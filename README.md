@@ -1,2 +1,2 @@
 # openziti-docker
-Openziti docker-compose installation
+Openziti docker-compose installation.
